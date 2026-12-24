@@ -1,0 +1,30 @@
+name: Feature idea
+description: Suggest a focused improvement for a jam team.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation you run into during a jam.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: Share the smallest useful change you have in mind.
+    validations:
+      required: true
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Who would benefit?
+      options:
+        - Solo developers
+        - Small teams
+        - Game jam organizers
+        - Other
+    validations:
+      required: true
+

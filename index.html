@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101827">
+    <meta name="description" content="A tiny, local-first planning board for game jams and small creative teams.">
+    <title>JamSprint — game jam planner</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <main class="shell">
+      <header class="topbar">
+        <a class="brand" href="#top" aria-label="JamSprint home">
+          <span class="brand-mark" aria-hidden="true">J</span>
+          <span>JamSprint</span>
+        </a>
+        <nav class="top-actions" aria-label="Board actions">
+          <button class="button button-quiet" id="import-button" type="button">Import</button>
+          <button class="button button-quiet" id="export-button" type="button">Export JSON</button>
+          <input class="visually-hidden" id="import-file" type="file" accept="application/json,.json">
+        </nav>
+      </header>
+
+      <section class="hero" id="top" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">A calm place to ship a tiny game</p>
+          <h1 id="page-title">Make the jam<br><span>playable.</span></h1>
+          <p class="hero-description">Keep the next small step visible. Plan features, art, audio, bugs, and polish together.</p>
+        </div>
+        <aside class="deadline-card" aria-labelledby="deadline-heading">
+          <div class="deadline-heading-row">
+            <div>
+              <p class="eyebrow">The finish line</p>
+              <h2 id="deadline-heading">Jam countdown</h2>
+            </div>
+            <span class="clock-icon" aria-hidden="true">◷</span>
+          </div>
+          <label class="field-label" for="deadline-input">Set your deadline</label>
+          <div class="deadline-controls">
+            <input id="deadline-input" type="datetime-local">
+            <button class="icon-button" id="clear-deadline" type="button" aria-label="Clear deadline" title="Clear deadline">×</button>
+          </div>
+          <p class="countdown" id="countdown" aria-live="polite">Choose a deadline to start the countdown.</p>
+        </aside>
+      </section>
+
+      <section class="workspace" aria-label="Jam planning board">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Keep it small, keep it moving</p>
+            <h2>Your board</h2>
+          </div>
+          <label class="search-wrap">
+            <span class="visually-hidden">Search tasks</span>
+            <span aria-hidden="true">⌕</span>
+            <input id="search-input" type="search" placeholder="Find a task…" autocomplete="off">
+          </label>
+        </div>
+
+        <form class="task-form" id="task-form">
+          <div class="form-main">
+            <label class="field-label" for="task-title">Next useful task</label>
+            <input id="task-title" name="title" type="text" maxlength="100" placeholder="e.g. Add a restart button after game over" required>
+          </div>
+          <div class="form-side">
+            <label class="field-label" for="task-kind">Type</label>
+            <select id="task-kind" name="kind">
+              <option>Feature</option>
+              <option>Bug</option>
+              <option>Art</option>
+              <option>Audio</option>
+              <option>Polish</option>
+            </select>
+          </div>
+          <div class="form-side">
+            <label class="field-label" for="task-owner">Owner</label>
+            <input id="task-owner" name="owner" type="text" maxlength="32" placeholder="Optional">
+          </div>
+          <button class="button button-primary add-button" type="submit"><span aria-hidden="true">＋</span> Add task</button>
+        </form>
+
+        <div class="board" id="board" aria-live="polite"></div>
+        <p class="status-message" id="status-message" role="status"></p>
+      </section>
+
+      <footer class="footer">
+        <p>Your board stays in this browser. Export a JSON backup before switching devices.</p>
+        <span class="privacy-mark"><span aria-hidden="true">●</span> Local-first · No account · No tracking</span>
+      </footer>
+    </main>
+  </body>
+</html>
+

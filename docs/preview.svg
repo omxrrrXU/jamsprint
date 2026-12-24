@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">JamSprint game jam planner preview</title>
+  <desc id="desc">Dark game jam planning board with a countdown, task entry form, and three task columns.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#172235"/><stop offset="1" stop-color="#101827"/></linearGradient>
+    <linearGradient id="lime" x2="0" y2="1"><stop stop-color="#d8ff90"/><stop offset="1" stop-color="#b7ec50"/></linearGradient>
+  </defs>
+  <rect width="1200" height="720" rx="22" fill="url(#bg)"/>
+  <rect x="44" y="36" width="30" height="30" rx="9" fill="url(#lime)"/>
+  <text x="84" y="57" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="18" font-weight="700">JamSprint</text>
+  <text x="44" y="124" fill="#c9f66f" font-family="monospace" font-size="12" letter-spacing="2">A CALM PLACE TO SHIP A TINY GAME</text>
+  <text x="44" y="190" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="58" font-weight="700">Make the jam</text>
+  <text x="44" y="246" fill="#c9f66f" font-family="Arial,sans-serif" font-size="58" font-weight="700">playable.</text>
+  <rect x="757" y="100" width="398" height="168" rx="16" fill="#1a2637" stroke="#40513a"/>
+  <text x="783" y="132" fill="#c9f66f" font-family="monospace" font-size="11" letter-spacing="2">THE FINISH LINE</text>
+  <text x="783" y="162" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="20" font-weight="700">Jam countdown</text>
+  <rect x="783" y="180" width="330" height="34" rx="7" fill="#111a28" stroke="#3b4654"/>
+  <text x="797" y="202" fill="#b5bfca" font-family="Arial,sans-serif" font-size="12">Set your deadline</text>
+  <text x="783" y="242" fill="#c9f66f" font-family="monospace" font-size="12">1d 08h 42m remaining</text>
+  <text x="44" y="323" fill="#f5f5f2" font-family="Arial,sans-serif" font-size="27" font-weight="700">Your board</text>
+  <rect x="44" y="344" width="1111" height="68" rx="11" fill="#171f2d" stroke="#344052"/>
+  <text x="65" y="370" fill="#9ca7b7" font-family="Arial,sans-serif" font-size="11">NEXT USEFUL TASK</text>
+  <text x="65" y="394" fill="#e9edf2" font-family="Arial,sans-serif" font-size="14">Add a restart button after game over</text>
+  <rect x="703" y="359" width="115" height="38" rx="8" fill="#111a28" stroke="#344052"/>
+  <text x="721" y="383" fill="#d2d8df" font-family="Arial,sans-serif" font-size="12">Feature</text>
+  <rect x="836" y="359" width="140" height="38" rx="8" fill="#111a28" stroke="#344052"/>
+  <text x="854" y="383" fill="#d2d8df" font-family="Arial,sans-serif" font-size="12">Owner (optional)</text>
+  <rect x="990" y="359" width="142" height="38" rx="8" fill="url(#lime)"/>
+  <text x="1011" y="383" fill="#172212" font-family="Arial,sans-serif" font-size="12" font-weight="700">＋ Add task</text>
+  <g font-family="monospace" font-size="11" letter-spacing="1">
+    <rect x="44" y="430" width="355" height="226" rx="12" fill="#171f2d" stroke="#344052"/>
+    <text x="64" y="462" fill="#cdd5e1">●  NEXT UP</text><text x="358" y="462" fill="#9ca7b7">2</text>
+    <rect x="61" y="482" width="321" height="70" rx="9" fill="#1c2636" stroke="#29374a"/>
+    <text x="76" y="510" fill="#edf0f3" font-family="Arial,sans-serif" font-size="13" font-weight="700">Restart button after game over</text>
+    <text x="76" y="536" fill="#abc6ff" font-size="9">FEATURE</text>
+    <rect x="422" y="430" width="355" height="226" rx="12" fill="#171f2d" stroke="#344052"/>
+    <text x="442" y="462" fill="#cdd5e1">●  IN PROGRESS</text><text x="736" y="462" fill="#9ca7b7">1</text>
+    <rect x="439" y="482" width="321" height="70" rx="9" fill="#1c2636" stroke="#29374a"/>
+    <text x="454" y="510" fill="#edf0f3" font-family="Arial,sans-serif" font-size="13" font-weight="700">Tune first level jump height</text>
+    <text x="454" y="536" fill="#abc6ff" font-size="9">POLISH</text>
+    <rect x="800" y="430" width="355" height="226" rx="12" fill="#171f2d" stroke="#344052"/>
+    <text x="820" y="462" fill="#cdd5e1">●  SHIPPED</text><text x="1114" y="462" fill="#9ca7b7">1</text>
+    <rect x="817" y="482" width="321" height="70" rx="9" fill="#1c2636" stroke="#29374a"/>
+    <text x="832" y="510" fill="#edf0f3" font-family="Arial,sans-serif" font-size="13" font-weight="700">Add title screen music</text>
+    <text x="832" y="536" fill="#abc6ff" font-size="9">AUDIO</text>
+  </g>
+</svg>
+
